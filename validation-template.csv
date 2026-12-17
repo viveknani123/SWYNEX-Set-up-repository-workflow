@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept valid CSV with 24 records,Valid CSV. Records checked: 24,PASS,evidence/T01-normal.txt
+T02,Empty input,Reject empty input,Input file is empty.,PASS,evidence/T02-empty.txt
+T03,Constraint violation,Reject negative duration,Negative duration rejected at line 2.,PASS,evidence/T03-invalid-duration.txt

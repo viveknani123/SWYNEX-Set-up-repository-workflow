@@ -1,0 +1,1 @@
+FAIL: duration_seconds cannot be negative at line 2.
