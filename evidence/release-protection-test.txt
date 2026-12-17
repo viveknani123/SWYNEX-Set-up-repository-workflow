@@ -1,0 +1,6 @@
+Test: Direct push to main using a single-parent commit
+Command: git push origin HEAD:main
+Expected: Remote rejects the direct update.
+Observed: Remote rejected the push.
+Message: Direct updates to main are blocked.
+Result: PASS - Protected release rule worked.

@@ -68,3 +68,19 @@ See docs/workflow-diagram.md.
 
 ## Current Status
 Repository setup, input preservation, CSV validation, three test scenarios, evidence collection, and workflow documentation completed.
+
+## Protected Release Path
+
+- A local bare Git repository is used as the remote.
+
+- A server-side pre-receive hook protects the main branch.
+
+- Direct single-parent commits to main are rejected.
+
+- Release merge commits are allowed.
+
+- A direct-push rejection test was executed and recorded.
+
+- Evidence: evidence/release-protection-test.txt
+
+- This is a local simulation, not GitHub branch protection.
